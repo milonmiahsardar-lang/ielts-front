@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Reading Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">IELTS Reading Practice</div>
+        <div id="timer">60:00</div>
+    </header>
+
+    <main class="container">
+
+        <section class="passage-panel">
+            <h2>Reading Passage 1</h2>
+
+            <p>
+                The sense of smell, or olfaction, is powerful. Odours affect us
+                on a physical, psychological and social level. For the most part,
+                however, we breathe in the aromas which surround us without being
+                consciously aware of their importance to us.
+            </p>
+
+            <p>
+                It is only when the faculty of smell is impaired for some reason
+                that we begin to realise the essential role the sense of smell
+                plays in our sense of well-being.
+            </p>
+
+            <p>
+                Researchers have found that smell can trigger memories more
+                effectively than sight or sound. A particular aroma may instantly
+                remind someone of childhood experiences or important life events.
+            </p>
+        </section>
+
+        <section class="question-panel">
+            <h2>Questions 1–5</h2>
+
+            <div class="question">
+                <p>1. Odours affect people on several levels.</p>
+                <input type="text" id="q1" placeholder="TRUE/FALSE/NOT GIVEN">
+            </div>
+
+            <div class="question">
+                <p>2. Most people are always aware of surrounding smells.</p>
+                <input type="text" id="q2" placeholder="TRUE/FALSE/NOT GIVEN">
+            </div>
+
+            <div class="question">
+                <p>3. People value smell more when it is impaired.</p>
+                <input type="text" id="q3" placeholder="TRUE/FALSE/NOT GIVEN">
+            </div>
+
+            <div class="question">
+                <p>4. Smell is less effective than sound in triggering memories.</p>
+                <input type="text" id="q4" placeholder="TRUE/FALSE/NOT GIVEN">
+            </div>
+
+            <div class="question">
+                <p>5. Aromas can remind people of childhood.</p>
+                <input type="text" id="q5" placeholder="TRUE/FALSE/NOT GIVEN">
+            </div>
+
+            <button id="submitBtn">Submit Answers</button>
+
+            <div id="result"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
